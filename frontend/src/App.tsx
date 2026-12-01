@@ -389,15 +389,15 @@ style={{
 
 
 
-          EduClear brings registrations, learner management, billing, statements,
+          EduClear helps South African schools manage online admissions, learner records,
 
 
 
-          payments, payroll, reports and parent communication into one premium
+          school fees, statements, payments, payroll, reports and parent communication
 
 
 
-          school management platform.
+          in one school management system.
 
 
 
